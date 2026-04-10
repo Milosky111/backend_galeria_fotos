@@ -1,0 +1,2 @@
+# backend_galeria_fotos
+galeria_AMI_AWS
